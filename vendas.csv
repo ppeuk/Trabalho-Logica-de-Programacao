@@ -1,0 +1,16 @@
+data;produto;categoria;quantidade;preco;pagamento
+2026-10-01;Café expresso;Bebidas;12;6.00;Pix
+2026-10-02;Pão de queijo;Salgados;15;5.50;Dinheiro
+2026-10-03;Cappuccino;Bebidas;8;9.50;Cartão de débito
+2026-10-06;Bolo de cenoura;Doces;6;8.00;Pix
+2026-10-08;Coxinha;Salgados;10;7.00;Pix
+2026-10-10;Café expresso;Bebidas;18;6.00;Cartão de débito
+2026-10-13;Suco de laranja;Bebidas;7;8.50;Pix
+2026-10-15;Brigadeiro;Doces;20;3.50;Dinheiro
+2026-10-17;Pão de queijo;Salgados;22;5.50;Pix
+2026-10-20;Cappuccino;Bebidas;11;9.50;Cartão de crédito
+2026-10-22;Bolo de cenoura;Doces;9;8.00;Cartão de débito
+2026-10-24;Café expresso;Bebidas;25;6.00;Pix
+2026-10-27;Coxinha;Salgados;14;7.00;Dinheiro
+2026-10-29;Brigadeiro;Doces;16;3.50;Pix
+2026-10-31;Pão de queijo;Salgados;16;5.50;Cartão de crédito
